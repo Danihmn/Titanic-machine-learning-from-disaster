@@ -1,0 +1,16 @@
+[project]
+name = "titanic-machine-learning-from-disaster"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Danihmn", email = "daniel.bezerra.mult@gmail.com" }]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyterlab>=4.6.6",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+]
+
+[project.scripts]
+titanic-machine-learning-from-disaster = "titanic_machine_learning_from_disaster:main"
