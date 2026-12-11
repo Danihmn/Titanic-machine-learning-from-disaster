@@ -53,8 +53,8 @@ Model: `LogisticRegression(max_iter=1000)`. Not bad for a simple baseline.
 
 ```
 .
-├── pipeline.ipynb      # Full analysis, pipeline and model
-├── datasets/           # Kaggle CSV files (not in the repo)
+├── titanic.ipynb       # Full analysis, pipeline and model
+├── datasets/           # Kaggle CSV files (train, test, gender_submission)
 ├── pyproject.toml      # Project dependencies
 ├── uv.lock             # Locked versions
 └── README.md
@@ -69,11 +69,7 @@ Model: `LogisticRegression(max_iter=1000)`. Not bad for a simple baseline.
    cd Titanic-machine-learning-from-disaster
    ```
 
-2. Download the data from the [Kaggle competition page](https://www.kaggle.com/competitions/titanic/data) and put these files inside a `datasets/` folder:
-
-   - `train.csv`
-   - `test.csv`
-   - `gender_submission.csv`
+2. The Kaggle data is already in the `datasets/` folder (`train.csv`, `test.csv`, `gender_submission.csv`). You can also get it from the [Kaggle competition page](https://www.kaggle.com/competitions/titanic/data).
 
 3. Install the dependencies:
 
@@ -81,7 +77,7 @@ Model: `LogisticRegression(max_iter=1000)`. Not bad for a simple baseline.
    uv sync
    ```
 
-4. Open JupyterLab and run `pipeline.ipynb`:
+4. Open JupyterLab and run `titanic.ipynb`:
 
    ```bash
    uv run jupyter lab
